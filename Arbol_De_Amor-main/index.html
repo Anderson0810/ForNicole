@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti 💖 Collage de Amor &amp; Hello Kitty</title>
+    <!-- Autoría y derechos -->
+    <meta name="author" content="Zero">
+    <meta name="copyright" content="Zero - Código libre no comercial">
+    <meta name="description" content="Collage de Amor Animado con temática Hello Kitty: una sorpresa interactiva y romántica para dedicar a tu pareja o ser querido.">
+    <meta name="keywords" content="amor, sorpresa, romántico, dedicatoria, collage, hello kitty, pareja, aniversario, regalo digital">
+    <meta name="robots" content="index, follow">
+    <!-- Estilos -->
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="Css/style.mobile.css" media="only screen and (max-width: 700px)">
+</head>
+<body>
+    <!-- Capa decorativa de Hello Kitty en el fondo -->
+    <div id="kitty-bg-layer" aria-hidden="true"></div>
+
+    <!-- Objetos y Hello Kittys flotantes -->
+    <div id="floating-objects" aria-hidden="true"></div>
+
+    <!-- Dedicatoria con Hello Kitty asomándose -->
+    <div class="dedication-wrapper" id="dedication-wrapper">
+      <img src="Img/hk-peeking.svg" alt="Hello Kitty" class="kitty-peek-card" aria-hidden="true">
+      <div class="dedication-text" id="dedication-text">
+        <div class="signature" id="signature"></div>
+      </div>
+    </div>
+
+    <!-- Cuenta regresiva -->
+    <div class="countdown" id="countdown"></div>
+
+    <!-- Collage de fotos reemplazando el árbol SVG -->
+    <div class="collage-container" id="collage-container">
+      <div class="collage-card photo-1">
+        <img src="Img/foto1.jpg" alt="Nosotros abrazados">
+        <img src="Img/hk-bow.svg" alt="" class="sticker-bow" aria-hidden="true">
+      </div>
+      <div class="collage-card photo-2">
+        <img src="Img/foto2.jpg" alt="Nosotros sonriendo">
+        <img src="Img/hk-classic.svg" alt="" class="sticker-kitty-tr" aria-hidden="true">
+      </div>
+      <div class="collage-card photo-4">
+        <img src="Img/foto4.jpg" alt="Nuestro beso">
+        <img src="Img/hk-wink.svg" alt="" class="sticker-kitty-bl" aria-hidden="true">
+      </div>
+      <div class="collage-card photo-5">
+        <img src="Img/foto5.jpg" alt="Tú hermosa">
+        <img src="Img/hk-bow.svg" alt="" class="sticker-bow-br" aria-hidden="true">
+      </div>
+      <div class="collage-card photo-3">
+        <img src="Img/foto3.jpg" alt="Haciendo un corazón juntos">
+        <img src="Img/hk-heart.svg" alt="" class="sticker-kitty-heart" aria-hidden="true">
+        <img src="Img/hk-bow.svg" alt="" class="sticker-bow-center" aria-hidden="true">
+      </div>
+    </div>
+
+    <!-- Visor ampliado al hacer clic en una foto -->
+    <div class="photo-modal" id="photo-modal" aria-hidden="true">
+      <div class="photo-modal-content">
+        <img src="Img/hk-peeking.svg" alt="" class="modal-kitty-peek" aria-hidden="true">
+        <img src="" alt="Foto ampliada" id="photo-modal-img">
+      </div>
+    </div>
+
+    <audio src="Music/music2.mp3" id="bg-music" preload="auto"></audio>
+    <script src="Js/script.js"></script>
+</body>
+</html>

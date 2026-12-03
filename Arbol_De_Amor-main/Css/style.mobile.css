@@ -1,0 +1,85 @@
+/*© Zero - Código libre no comercial*/
+
+body {
+  font-size: 15px;
+  background-size: 120px 120px, cover;
+}
+
+.collage-container {
+  width: 78vw;
+  height: 78vw;
+  max-width: 330px;
+  max-height: 330px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.collage-container.move-and-scale {
+  left: 50%;
+  top: 67%;
+  transform: translate(-50%, -50%) scale(0.95);
+}
+
+.collage-card {
+  padding: 5px 5px 14px 5px;
+  border-radius: 10px;
+}
+
+.sticker-bow,
+.sticker-bow-br,
+.sticker-bow-center {
+  width: 32px;
+}
+
+.sticker-kitty-tr,
+.sticker-kitty-bl {
+  width: 40px;
+}
+
+.sticker-kitty-heart {
+  width: 48px;
+  bottom: -16px;
+  right: -14px;
+}
+
+.dedication-wrapper {
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92vw;
+  max-width: 92vw;
+}
+
+.kitty-peek-card {
+  top: -42px;
+  right: 16px;
+  width: 76px;
+}
+
+.dedication-text {
+  font-size: 0.92rem;
+  line-height: 1.38;
+  text-align: center;
+  max-height: 36vh;
+  padding: 0.9em 1em;
+}
+
+.signature {
+  margin: 1em auto 0 auto;
+  font-size: 1.35rem;
+  text-align: center;
+}
+
+.countdown {
+  bottom: 12px;
+  font-size: 1.75rem;
+  min-width: 58vw;
+  max-width: 90vw;
+  padding: 0.25em 0.9em;
+}
+
+.floating-petal {
+  width: 14px;
+  height: 18px;
+}

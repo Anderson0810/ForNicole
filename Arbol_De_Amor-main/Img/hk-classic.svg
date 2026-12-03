@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180">
+  <defs>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#d63384" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <!-- Head with ears unified outline -->
+    <path d="M 46 82
+             C 39 58, 40 34, 49 31
+             C 57 29, 71 46, 80 58
+             C 93 55, 107 55, 120 58
+             C 129 46, 143 29, 151 31
+             C 160 34, 161 58, 154 82
+             C 165 93, 168 112, 161 127
+             C 152 146, 128 154, 100 154
+             C 72 154, 48 146, 39 127
+             C 32 112, 35 93, 46 82 Z"
+          fill="#ffffff" stroke="#231f20" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="56" cy="121" rx="9" ry="5.5" fill="#ff9ec4" opacity="0.75"/>
+    <ellipse cx="144" cy="121" rx="9" ry="5.5" fill="#ff9ec4" opacity="0.75"/>
+
+    <!-- Eyes -->
+    <ellipse cx="70" cy="108" rx="5.5" ry="7.5" fill="#231f20"/>
+    <ellipse cx="130" cy="108" rx="5.5" ry="7.5" fill="#231f20"/>
+    <circle cx="68.5" cy="105" r="1.7" fill="#ffffff"/>
+    <circle cx="128.5" cy="105" r="1.7" fill="#ffffff"/>
+
+    <!-- Nose -->
+    <ellipse cx="100" cy="119" rx="7.5" ry="5" fill="#ffd23f" stroke="#231f20" stroke-width="3"/>
+
+    <!-- Left whiskers -->
+    <path d="M 16 96 Q 32 99 45 103" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 12 113 Q 28 113 43 113" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 18 130 Q 34 127 47 123" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Right whiskers -->
+    <path d="M 184 96 Q 168 99 155 103" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 188 113 Q 172 113 157 113" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 182 130 Q 166 127 153 123" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Iconic Pink Bow -->
+    <g transform="translate(139, 57) rotate(26)">
+      <path d="M -5 -4 C -24 -22, -32 8, -14 14 C -8 16, -3 8, -2 4 Z" fill="#ff3b8d" stroke="#231f20" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M 5 -4 C 24 -22, 32 8, 14 14 C 8 16, 3 8, 2 4 Z" fill="#ff3b8d" stroke="#231f20" stroke-width="3.8" stroke-linejoin="round"/>
+      <ellipse cx="-10" cy="1" rx="3.2" ry="2.2" fill="#ff85b7" stroke="#231f20" stroke-width="2"/>
+      <ellipse cx="10" cy="1" rx="3.2" ry="2.2" fill="#ff85b7" stroke="#231f20" stroke-width="2"/>
+      <circle cx="0" cy="0" r="8" fill="#ff5ca1" stroke="#231f20" stroke-width="3.8"/>
+      <circle cx="-2.5" cy="-2.5" r="2" fill="#ffffff" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

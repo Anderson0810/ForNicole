@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230">
+  <defs>
+    <filter id="shadowHeart" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#d63384" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadowHeart)">
+    <!-- Feet -->
+    <ellipse cx="78" cy="206" rx="14" ry="9" fill="#ffffff" stroke="#231f20" stroke-width="4"/>
+    <ellipse cx="122" cy="206" rx="14" ry="9" fill="#ffffff" stroke="#231f20" stroke-width="4"/>
+
+    <!-- Pink Dress / Overalls -->
+    <path d="M 67 146 L 133 146 L 144 198 C 144 204, 56 204, 56 198 Z" fill="#ff4f9a" stroke="#231f20" stroke-width="4.2" stroke-linejoin="round"/>
+    <!-- Shirt sleeves -->
+    <path d="M 69 146 C 55 148, 46 160, 48 172 L 62 174 L 69 162 Z" fill="#ffb8d6" stroke="#231f20" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 131 146 C 145 148, 154 160, 152 172 L 138 174 L 131 162 Z" fill="#ffb8d6" stroke="#231f20" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Cute arms holding heart -->
+    <circle cx="57" cy="174" r="9.5" fill="#ffffff" stroke="#231f20" stroke-width="4"/>
+    <circle cx="143" cy="174" r="9.5" fill="#ffffff" stroke="#231f20" stroke-width="4"/>
+
+    <!-- Big Heart -->
+    <path d="M 100 198
+             C 76 183, 66 168, 72 155
+             C 77 144, 92 145, 100 156
+             C 108 145, 123 144, 128 155
+             C 134 168, 124 183, 100 198 Z"
+          fill="#ff1f6b" stroke="#231f20" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M 81 157 C 83 153, 88 152, 91 154" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Head with ears -->
+    <path d="M 46 80
+             C 39 56, 40 32, 49 29
+             C 57 27, 71 44, 80 56
+             C 93 53, 107 53, 120 56
+             C 129 44, 143 27, 151 29
+             C 160 32, 161 56, 154 80
+             C 165 91, 168 110, 161 125
+             C 152 144, 128 152, 100 152
+             C 72 152, 48 144, 39 125
+             C 32 110, 35 91, 46 80 Z"
+          fill="#ffffff" stroke="#231f20" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Cheeks -->
+    <ellipse cx="56" cy="119" rx="9" ry="5.5" fill="#ff9ec4" opacity="0.75"/>
+    <ellipse cx="144" cy="119" rx="9" ry="5.5" fill="#ff9ec4" opacity="0.75"/>
+
+    <!-- Eyes -->
+    <ellipse cx="70" cy="106" rx="5.5" ry="7.5" fill="#231f20"/>
+    <ellipse cx="130" cy="106" rx="5.5" ry="7.5" fill="#231f20"/>
+    <circle cx="68.5" cy="103" r="1.7" fill="#ffffff"/>
+    <circle cx="128.5" cy="103" r="1.7" fill="#ffffff"/>
+
+    <!-- Nose -->
+    <ellipse cx="100" cy="117" rx="7.5" ry="5" fill="#ffd23f" stroke="#231f20" stroke-width="3"/>
+
+    <!-- Whiskers -->
+    <path d="M 16 94 Q 32 97 45 101" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 12 111 Q 28 111 43 111" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 18 128 Q 34 125 47 121" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 184 94 Q 168 97 155 101" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 188 111 Q 172 111 157 111" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 182 128 Q 166 125 153 121" fill="none" stroke="#231f20" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Bow -->
+    <g transform="translate(139, 55) rotate(26)">
+      <path d="M -5 -4 C -24 -22, -32 8, -14 14 C -8 16, -3 8, -2 4 Z" fill="#ff2e7e" stroke="#231f20" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M 5 -4 C 24 -22, 32 8, 14 14 C 8 16, 3 8, 2 4 Z" fill="#ff2e7e" stroke="#231f20" stroke-width="3.8" stroke-linejoin="round"/>
+      <circle cx="0" cy="0" r="8" fill="#ff5ca1" stroke="#231f20" stroke-width="3.8"/>
+    </g>
+  </g>
+</svg>
